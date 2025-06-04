@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋, I'm Giordana Bucci!</h1>
-<h3 align="center">A passionate developer from Brazil💜</h3>
+<h3 align="center">A passionate (almost) computer scientist from Brazil💜</h3>
 
 <img align="rigth" href=""/>
 
-- 🌱 I’m currently learning **Java, Python and C**
-- 🎓 Computer Science undergraduate student in <a href="https://inf.ufg.br/p/30138-ciencia-da-computacao">Federal University of Goiás (UFG) - Goiânia, Brasil </a>
+- 🌱 I’m currently working with **Python** in Data Science and Machine Learning projects
+- 🎓 Computer Science undergraduate student in <a href="https://inf.ufg.br/p/30138-ciencia-da-computacao">Federal University of Goiás (UFG) - Brasil </a>
 - 📫 How to reach me **giordanabbucci@gmail.com**
 
 

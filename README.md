@@ -2,7 +2,7 @@
 
 **AI & Machine Learning Engineer | Data Scientist | Computer Science Researcher**
 
-I work where machine learning, data pipelines, and real software meet. Currently a **Mitacs Globalink Research Intern** at **Algoma University (Canada)** researching 3D Gaussian Splatting compression via quantum and classical optimization. Previously spent 2+ years in applied R&D at the **Center of Excellence in Artificial Intelligence (CEIA)** in Brazil and completed a research exchange at **Flinders University (Australia)**.
+I work where machine learning, data pipelines, and real software meet. Currently a **Mitacs Globalink Research Intern** at **Algoma University (Canada)** researching 3D Gaussian Splatting compression via quantum and classical optimization. Previously spent 2+ years in applied R&D at the **Center of Excellence in Artificial Intelligence (CEIA)** in Brazil and completed a research internship at **Flinders University (Australia)**.
 
 - 🔬 **Research:** First-author IEEE publications (**IEEE COMPSAC 2025**, **IEEE SPMB 2026**, **IEEE CCECE 2027** submission) · 11+ published works · [Google Scholar](https://scholar.google.com/citations?user=djwkuNQAAAAJ)
 - 🏆 **Awards:** Mitacs Globalink Research Award · 1st Place CTIC (SBCAS 2025) · Top 10 CTIC (CSBC 2025) · 2nd Place Datathon (ENGOPE 2024)

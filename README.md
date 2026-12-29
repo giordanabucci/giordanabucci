@@ -1,21 +1,29 @@
-<h1 align="center">Hi 👋, I'm Giordana Bucci!</h1>
-<h3 align="center">A passionate (almost) computer scientist from Brazil💜</h3>
+### Hi, I'm Giordana Bucci 👋
 
-<img align="rigth" href=""/>
+**AI & Machine Learning Engineer | Data Scientist | Computer Science Researcher**
 
-- 🌱 I’m currently working with **Python** in Data Science and Machine Learning projects
-- 🎓 Computer Science undergraduate student in <a href="https://inf.ufg.br/p/30138-ciencia-da-computacao">Federal University of Goiás (UFG) - Brasil </a>
-- 📫 How to reach me **giordanabbucci@gmail.com**
+I work where machine learning, data pipelines, and real software meet. Currently a **Mitacs Globalink Research Intern** at **Algoma University (Canada)** researching 3D Gaussian Splatting compression via quantum and classical optimization. Previously spent 2+ years in applied R&D at the **Center of Excellence in Artificial Intelligence (CEIA)** in Brazil and completed a research exchange at **Flinders University (Australia)**.
 
+- 🔬 **Research:** First-author IEEE publications (**IEEE COMPSAC 2025**, **IEEE SPMB 2026**, **IEEE CCECE 2027** submission) · 11+ published works · [Google Scholar](https://scholar.google.com/citations?user=djwkuNQAAAAJ)
+- 🏆 **Awards:** Mitacs Globalink Research Award · 1st Place CTIC (SBCAS 2025) · Top 10 CTIC (CSBC 2025) · 2nd Place Datathon (ENGOPE 2024)
+- 🌍 **Open to:** Remote international roles in **AI Engineering, ML Engineering, Data Science, or Data Engineering**
+- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/giordana-bucci/) · [Email](mailto:giordanabbucci@gmail.com)
 
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/giordana bucci" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="giordana bucci" height="30" width="40" /></a>
-<a href="https://instagram.com/giogio_bucci" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="giogio_bucci" height="30" width="40" /></a>
-</p>
+### Selected Projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**papers-summary-shorts**](https://github.com/giordanabucci/papers-summary-shorts) | End-to-end AI pipeline turning Computer Science arXiv papers into vertical YouTube Shorts with local neural TTS and dynamic subtitles | Python, Gemini 2.5 Flash, Kokoro-82M (MLX) |
+| [**metadata-extractor-api**](https://github.com/giordanabucci/metadata-extractor-api) | REST API that extracts structured bibliographic metadata from academic PDF articles | Python 3.12, FastAPI, Gemini, Pydantic |
+| [**solar-energy-analysis**](https://github.com/Flinders-Green-Energy-Projects/solar-energy-analysis) | Counterfactual ML modeling of campus microgrid solar curtailment losses (Flinders University, Australia · *R² = 0.9437*, IEEE CCECE 2027 submission) | Python, LightGBM, XGBoost, Scikit-learn |
+| [**ml-playground**](https://github.com/giordanabucci/ml-playground) | Interactive playground for exploring and visualizing machine learning concepts | TypeScript |
 
+---
 
+### Core Stack
+
+- **AI / LLMs / ML:** Python, PyTorch, Transformers, Scikit-learn, LightGBM, XGBoost, OpenAI API (Fine-Tuning & RAG), LangChain, LangGraph, Computer Vision, Model Evaluation
+- **Data & Backend:** SQL, FastAPI, Pydantic, Prefect, PostgreSQL, Milvus, ETL/ELT, Business Intelligence (BI)
+- **Cloud & Engineering:** Google Cloud Platform (GCP), Docker, Pytest, GitHub Actions, Git
